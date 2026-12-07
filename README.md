@@ -280,7 +280,7 @@ project under that license.
 
 **Haroon**
 
--   GitHub: [@YOUR-USERNAME](https://github.com/YOUR-USERNAME)
+-   GitHub: [@EMAN-AI](https://github.com/HaroonMinhasTech/EMAN-AI)
 -   LinkedIn: [Haroon](https://www.linkedin.com/)
 
 ------------------------------------------------------------------------
