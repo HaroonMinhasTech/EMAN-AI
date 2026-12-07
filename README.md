@@ -58,7 +58,7 @@ Chat • Voice • Control • Automate • Explore
 
 |                     Home Screen                     |                     Chat Screen                     |                           Settings                          |
 | :-------------------------------------------------: | :-------------------------------------------------: | :---------------------------------------------------------: |
-| <img src="assets/home.png" width="220" alt="Home"> | <img src="assets/chat.png" width="220" alt="Chat"> | \<img src="assets/settings.png" width="220" alt="Settings"> |
+| <img src="assets/home.png" width="220" alt="Home"> | <img src="assets/chat.png" width="220" alt="Chat"> | <img src="assets/settings.png" width="220" alt="Settings"> |
 
 ---
 
