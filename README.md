@@ -1,5 +1,3 @@
-# EMAN-AI
-EMAN AI - Your Personal AI Assistant (Android + Termux)
 # 🤖 EMAN AI — Your Personal AI Assistant
 
 ![EMAN AI Banner](https://via.placeholder.com/1200x400?text=EMAN+AI+Personal+Assistant) <!-- Apni banner image ka link yahan dalein -->
@@ -54,3 +52,118 @@ Agar aap khud is app ko build karna chahte hain ya Termux bot setup karna chahte
 1. Is repository ko clone karein:
    ```bash
    git clone https://github.com/YOUR-USERNAME/EMAN-AI.git
+Android Studio mein project open karein.
+
+Project ko build karein aur phone mein install karein.
+2️⃣ API Keys (AI ke liye)
+App ke andar Settings > API Provider par jayein aur apni API key dalein:
+
+Google Gemini: Google AI Studio se free key lein.
+
+OpenRouter / Groq: OpenRouter ya Groq se key lein.
+
+ElevenLabs (Voice): ElevenLabs se API key aur Voice ID lein.
+
+3️⃣ Termux Setup (WhatsApp Bot ke liye)
+Yeh step zaroori hai agar aap WhatsApp automation chahte hain.
+
+Termux aur Termux:API install karein (F-Droid se).
+
+Termux mein yeh commands chalayein:
+
+bash
+pkg update && pkg upgrade -y
+pkg install nodejs git -y
+termux-setup-storage
+Is repository ke termux-bot folder ko Termux mein copy karein ya clone karein.
+
+Bot ki libraries install karein:
+
+bash
+cd eman-wa-bot
+npm install
+Bot start karein:
+
+bash
+node bot.js
+QR code scan karein (WhatsApp > Linked Devices).
+
+Ab App ke Settings > Termux Settings mein IP address (127.0.0.1 ya phone ka IP) dalein.
+
+🛠️ Technology Stack
+Frontend: Kotlin, Jetpack Compose
+
+Backend (App): NanoHTTPD (Local Server)
+
+WhatsApp Bot: Node.js, Baileys Library
+
+AI Providers: Google Gemini, Groq, OpenRouter, Mistral, Cerebras
+
+Voice: Android TTS, ElevenLabs
+
+Commands: MediaStore, CameraX, Termux:API
+
+📂 Project Structure
+text
+com.emanai.assistant/
+├── MainActivity.kt          # Entry point
+├── model/                   # Data classes
+├── data/                    # Managers (AIManager, CommandHub, etc.)
+├── handlers/                # Device, Voice, WhatsApp handlers
+├── music/                   # Music playback system
+├── ui/                      # Screens, Dialogs, Components
+└── activities/              # Thin activity wrappers
+⚠️ Important Notes (Zaroori Baatein)
+Foreground Service: App ke background mein chalne ke liye notification zaroori hai. Ise band na karein warna WhatsApp bot connect nahi hoga.
+
+WhatsApp Ban Risk: Baileys ek unofficial library hai. Spam na karein warna WhatsApp number ban ho sakta hai.
+
+API Costs: ElevenLabs free plan par limit hai. Apni zaroorat ke mutabiq plan upgrade karein.
+
+Cleartext Traffic: App local server se connect hone ke liye http:// use karti hai, is liye Manifest mein android:usesCleartextTraffic="true" add karna zaroori hai.
+
+🤝 Contributing
+Agar aap is project mein kuch add karna chahte hain ya bugs fix karne hain, to pull requests welcome hain!
+
+Fork karein.
+
+Branch banayein (git checkout -b feature/AmazingFeature).
+
+Commit karein (git commit -m 'Add some AmazingFeature').
+
+Push karein (git push origin feature/AmazingFeature).
+
+Pull Request kholein.
+
+📝 License
+This project is licensed under the MIT License. Details ke liye LICENSE file dekhein.
+
+👨‍💻 Developer
+Haroon
+
+GitHub: @YOUR-USERNAME
+
+LinkedIn: Haroon
+
+⭐ Agar aap ko yeh project pasand aaya, to is repository ko Star zaroor karein! Aap ke support se hum isay aur behtar bana sakte hain.
+
+Made with ❤️ by Haroon
+
+text
+
+---
+
+### 🎯 Is README Mein Kya Kya Hai?
+
+1. **Banner aur Title:** Project ki pehchan.
+2. **Download Link:** APK download karne ka button (jo aap ne GitHub Release se banaya hoga).
+3. **Features:** Har feature ka detail.
+4. **Screenshots:** Placeholder (aap apni images ka link dalein).
+5. **Setup Guide:** App, API keys, aur Termux bot ka poora tareeqa.
+6. **Tech Stack:** Kaunsi libraries use hui.
+7. **Project Structure:** Files ka layout.
+8. **Important Notes:** Ban risk, battery optimization, etc.
+9. **Contributing:** Dusre developers ke liye guide.
+10. **License aur Developer Info:** Aapka naam aur links.
+
+Aap isay copy karein, apne GitHub repository mein `README.md` ke naam se save karein, aur apni details (username, screenshots) update kar dein! 🚀
