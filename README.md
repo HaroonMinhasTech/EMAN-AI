@@ -8,13 +8,11 @@ Chat • Voice • Control • Automate • Explore
 
 </p>
 
-<p align="center">   ![Platform]\([https://img.shields.io/badge/Platform-Android-green](https://img.shields.io/badge/Platform-Android-green))   ![Language]\([https://img.shields.io/badge/Language-Kotlin-purple](https://img.shields.io/badge/Language-Kotlin-purple))   ![UI]\([https://img.shields.io/badge/UI-Jetpack%20Compose-blue](https://img.shields.io/badge/UI-Jetpack%20Compose-blue))   ![AI]\([https://img.shields.io/badge/AI-Multi%20Provider-orange](https://img.shields.io/badge/AI-Multi%20Provider-orange)) \</p>
-
 **EMAN AI** is a personal Android AI assistant designed to provide intelligent conversations, voice commands, device control, AI memory, WhatsApp automation and a modern AI workspace.
 
 ---
 
-<p align="center">   \<img src="assets/banner-features.png" width="100%" alt="EMAN AI Features"> \</p>
+<p align="center">   \<img src="assets/banner.png" width="100%" alt="EMAN AI Features"> \</p>
 
 ## ✨ Features
 
@@ -33,7 +31,7 @@ Chat • Voice • Control • Automate • Explore
 *Feature availability depends on app version, permissions, API configuration and device support.*
 
 ---
-<p align="center">   \<img src="assets/banner-download.png" width="100%" alt="Download EMAN AI"> \</p>
+<p align="center">   <img src="assets/banner-download.png" width="100%" alt="Download EMAN AI"> \</p>
 
 ## 📥 Download & Install
 
@@ -60,11 +58,11 @@ Chat • Voice • Control • Automate • Explore
 
 |                     Home Screen                     |                     Chat Screen                     |                           Settings                          |
 | :-------------------------------------------------: | :-------------------------------------------------: | :---------------------------------------------------------: |
-| <img src="assets/home.png" width="220" alt="Home"> | \<img src="assets/chat.png" width="220" alt="Chat"> | \<img src="assets/settings.png" width="220" alt="Settings"> |
+| <img src="assets/home.png" width="220" alt="Home"> | <img src="assets/chat.png" width="220" alt="Chat"> | \<img src="assets/settings.png" width="220" alt="Settings"> |
 
 ---
 
-<p align="center">   \<img src="assets/banner-setup.png" width="100%" alt="Installation and Setup"> \</p>
+<p align="center">   <img src="assets/banner-setup.png" width="100%" alt="Installation and Setup"> \</p>
 
 ## 🚀 Developer Installation
 
