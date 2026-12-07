@@ -1,4 +1,4 @@
-\<p align="center">   \<img src="assets/banner-main.png" width="100%" alt="EMAN AI Main Banner"> \</p>
+<img src="assets/banner-main.png" width="100%" alt="EMAN AI Main Banner"> \</p>
 
 # 🤖 EMAN AI
 
