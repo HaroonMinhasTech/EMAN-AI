@@ -1,7 +1,3 @@
-&#x20;\<p align="center">
-&#x20; \<img src="assets/icon.png" width="120" alt="EMAN AI Icon">
-\</p>
-
 \<p align="center">   \<img src="assets/banner-main.png" width="100%" alt="EMAN AI Main Banner"> \</p>
 
 # 🤖 EMAN AI
