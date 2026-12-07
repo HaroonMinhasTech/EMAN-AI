@@ -1,6 +1,6 @@
 # 🤖 EMAN AI — Your Personal AI Assistant
 
-![EMAN AI Banner](https://via.placeholder.com/1200x400?text=EMAN+AI+Personal+Assistant) <!-- Apni banner image ka link yahan dalein -->
+![EMAN AI Banner](https://raw.githubusercontent.com/YOUR-USERNAME/EMAN-AI/main/assets/banner.png) <!-- Apni banner image ka link yahan dalein ya yeh placeholder use karein -->
 
 **EMAN AI** ek advanced, emotional, aur female-voiced Android AI Assistant hai jo aapki personal assistant ki tarah kaam karti hai. Yeh app Android (Kotlin/Jetpack Compose) mein bani hai aur **Termux** (Node.js) ke zariye WhatsApp automation aur background commands ko support karti hai.
 
@@ -37,10 +37,10 @@ Aap EMAN AI ko seedha apne Android phone par download aur install kar sakte hain
 
 ## 📸 Screenshots
 
-<!-- Yahan apni app ki screenshots dalein -->
+<!-- Yahan apni app ki screenshots dalein. Agar nahi hain to yeh placeholders rehne dein -->
 | Home Screen | Chat Screen | Settings |
 | :---: | :---: | :---: |
-| ![Home](https://via.placeholder.com/250x500) | ![Chat](https://via.placeholder.com/250x500) | ![Settings](https://via.placeholder.com/250x500) |
+| ![Home](https://raw.githubusercontent.com/YOUR-USERNAME/EMAN-AI/main/assets/home.png) | ![Chat](https://raw.githubusercontent.com/YOUR-USERNAME/EMAN-AI/main/assets/chat.png) | ![Settings](https://raw.githubusercontent.com/YOUR-USERNAME/EMAN-AI/main/assets/settings.png) |
 
 ---
 
@@ -52,10 +52,8 @@ Agar aap khud is app ko build karna chahte hain ya Termux bot setup karna chahte
 1. Is repository ko clone karein:
    ```bash
    git clone https://github.com/YOUR-USERNAME/EMAN-AI.git
-Android Studio mein project open karein.
 
-Project ko build karein aur phone mein install karein.
-2️⃣ API Keys (AI ke liye)
+  2️⃣ API Keys (AI ke liye)
 App ke andar Settings > API Provider par jayein aur apni API key dalein:
 
 Google Gemini: Google AI Studio se free key lein.
@@ -146,24 +144,3 @@ GitHub: @YOUR-USERNAME
 LinkedIn: Haroon
 
 ⭐ Agar aap ko yeh project pasand aaya, to is repository ko Star zaroor karein! Aap ke support se hum isay aur behtar bana sakte hain.
-
-Made with ❤️ by Haroon
-
-text
-
----
-
-### 🎯 Is README Mein Kya Kya Hai?
-
-1. **Banner aur Title:** Project ki pehchan.
-2. **Download Link:** APK download karne ka button (jo aap ne GitHub Release se banaya hoga).
-3. **Features:** Har feature ka detail.
-4. **Screenshots:** Placeholder (aap apni images ka link dalein).
-5. **Setup Guide:** App, API keys, aur Termux bot ka poora tareeqa.
-6. **Tech Stack:** Kaunsi libraries use hui.
-7. **Project Structure:** Files ka layout.
-8. **Important Notes:** Ban risk, battery optimization, etc.
-9. **Contributing:** Dusre developers ke liye guide.
-10. **License aur Developer Info:** Aapka naam aur links.
-
-Aap isay copy karein, apne GitHub repository mein `README.md` ke naam se save karein, aur apni details (username, screenshots) update kar dein! 🚀
