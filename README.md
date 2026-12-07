@@ -15,7 +15,7 @@ WhatsApp automation together in one app.
 Download the latest APK from the project's GitHub Releases page:
 
 [![Download
-APK](https://img.shields.io/badge/Download-APK-brightgreen?style=for-the-badge&logo=android)](https://github.com/YOUR-USERNAME/EMAN-AI/releases/latest)
+APK](https://github.com/HaroonMinhasTech/EMAN-AI/releases/download/EmanAI/app-release.apk)
 
 1.  Open the latest release.
 2.  Download the APK asset.
