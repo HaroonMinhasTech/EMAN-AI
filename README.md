@@ -2,19 +2,19 @@
 
 # 🤖 EMAN AI
 
-\<p align="center">   \*\*Your Smart AI Assistant & Companion\*\*
+<p align="center">   \*\*Your Smart AI Assistant & Companion\*\*
 
 Chat • Voice • Control • Automate • Explore
 
-\</p>
+</p>
 
-\<p align="center">   ![Platform]\([https://img.shields.io/badge/Platform-Android-green](https://img.shields.io/badge/Platform-Android-green))   ![Language]\([https://img.shields.io/badge/Language-Kotlin-purple](https://img.shields.io/badge/Language-Kotlin-purple))   ![UI]\([https://img.shields.io/badge/UI-Jetpack%20Compose-blue](https://img.shields.io/badge/UI-Jetpack%20Compose-blue))   ![AI]\([https://img.shields.io/badge/AI-Multi%20Provider-orange](https://img.shields.io/badge/AI-Multi%20Provider-orange)) \</p>
+<p align="center">   ![Platform]\([https://img.shields.io/badge/Platform-Android-green](https://img.shields.io/badge/Platform-Android-green))   ![Language]\([https://img.shields.io/badge/Language-Kotlin-purple](https://img.shields.io/badge/Language-Kotlin-purple))   ![UI]\([https://img.shields.io/badge/UI-Jetpack%20Compose-blue](https://img.shields.io/badge/UI-Jetpack%20Compose-blue))   ![AI]\([https://img.shields.io/badge/AI-Multi%20Provider-orange](https://img.shields.io/badge/AI-Multi%20Provider-orange)) \</p>
 
 **EMAN AI** is a personal Android AI assistant designed to provide intelligent conversations, voice commands, device control, AI memory, WhatsApp automation and a modern AI workspace.
 
 ---
 
-\<p align="center">   \<img src="assets/banner-features.png" width="100%" alt="EMAN AI Features"> \</p>
+<p align="center">   \<img src="assets/banner-features.png" width="100%" alt="EMAN AI Features"> \</p>
 
 ## ✨ Features
 
@@ -33,12 +33,11 @@ Chat • Voice • Control • Automate • Explore
 *Feature availability depends on app version, permissions, API configuration and device support.*
 
 ---
-
-\<p align="center">   \<img src="assets/banner-download.png" width="100%" alt="Download EMAN AI"> \</p>
+<p align="center">   \<img src="assets/banner-download.png" width="100%" alt="Download EMAN AI"> \</p>
 
 ## 📥 Download & Install
 
-\<p align="center">   \<a href="[https://github.com/HaroonMinhasTech/EMAN-AI/releases/download/EmanAI/app-release.apk](https://github.com/HaroonMinhasTech/EMAN-AI/releases/download/EmanAI/app-release.apk)">     \<img src="[https://img.shields.io/badge/Download-EMAN%20AI%20APK-brightgreen?style=for-the-badge&logo=android](https://img.shields.io/badge/Download-EMAN%20AI%20APK-brightgreen?style=for-the-badge\&logo=android)" alt="Download APK">   \</a> \</p>
+<p align="center">   \<a href="[https://github.com/HaroonMinhasTech/EMAN-AI/releases/download/EmanAI/app-release.apk](https://github.com/HaroonMinhasTech/EMAN-AI/releases/download/EmanAI/app-release.apk)">     \<img src="[https://img.shields.io/badge/Download-EMAN%20AI%20APK-brightgreen?style=for-the-badge&logo=android](https://img.shields.io/badge/Download-EMAN%20AI%20APK-brightgreen?style=for-the-badge\&logo=android)" alt="Download APK">   \</a> \</p>
 
 **Direct APK Download:**
 
@@ -55,17 +54,17 @@ Chat • Voice • Control • Automate • Explore
 
 ---
 
-\<p align="center">   \<img src="assets/banner-screenshots.png" width="100%" alt="EMAN AI Screenshots"> \</p>
+<p align="center">   \<img src="assets/banner-screenshots.png" width="100%" alt="EMAN AI Screenshots"> \</p>
 
 ## 📸 Screenshots
 
 |                     Home Screen                     |                     Chat Screen                     |                           Settings                          |
 | :-------------------------------------------------: | :-------------------------------------------------: | :---------------------------------------------------------: |
-| \<img src="assets/home.png" width="220" alt="Home"> | \<img src="assets/chat.png" width="220" alt="Chat"> | \<img src="assets/settings.png" width="220" alt="Settings"> |
+| <img src="assets/home.png" width="220" alt="Home"> | \<img src="assets/chat.png" width="220" alt="Chat"> | \<img src="assets/settings.png" width="220" alt="Settings"> |
 
 ---
 
-\<p align="center">   \<img src="assets/banner-setup.png" width="100%" alt="Installation and Setup"> \</p>
+<p align="center">   \<img src="assets/banner-setup.png" width="100%" alt="Installation and Setup"> \</p>
 
 ## 🚀 Developer Installation
 
@@ -162,9 +161,9 @@ Follow the bot's instructions to link WhatsApp.
 
 ---
 
-\<p align="center">
+<p align="center">
 &#x20; \<img src="assets/banner-technology.png" width="100%" alt="Technology Stack">
-\</p>
+</p>
 
 ## 🛠️ Technology Stack
 
@@ -187,9 +186,9 @@ Follow the bot's instructions to link WhatsApp.
 
 ---
 
-\<p align="center">
+<p align="center">
 &#x20; \<img src="assets/banner-structure.png" width="100%" alt="Project Structure">
-\</p>
+</p>
 
 ## 📂 Project Structure
 
@@ -249,9 +248,9 @@ EMAN-AI/
 
 ---
 
-\<p align="center">
+<p align="center">
 &#x20; \<img src="assets/banner-contributing.png" width="100%" alt="Contributing">
-\</p>
+</p>
 
 ## 🤝 Contributing
 
@@ -280,9 +279,9 @@ git push origin feature/AmazingFeature
 
 ---
 
-\<p align="center">
+<p align="center">
 &#x20; \<img src="assets/banner-developer.png" width="100%" alt="Developer">
-\</p>
+</p>
 
 ## 👨‍💻 Developer
 
@@ -294,7 +293,7 @@ git push origin feature/AmazingFeature
 
 ---
 
-\<p align="center">
+<p align="center">
 &#x20; \<img src="assets/banner-license.png" width="100%" alt="License">
 \</p>
 
@@ -304,8 +303,8 @@ Add the MIT License text in a `LICENSE` file if you intend to distribute this pr
 
 ---
 
-\<p align="center">   ⭐ \*\*If you like EMAN AI, give this repository a Star!\*\*
+<p align="center">   ⭐ \*\*If you like EMAN AI, give this repository a Star!\*\*
 
 Made with ❤️ by **Haroon**
 
-\</p>
+</p>
